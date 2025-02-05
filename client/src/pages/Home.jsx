@@ -1,0 +1,19 @@
+import AppDownload from "../components/AppDownload";
+import Footer from "../components/Footer";
+import Hero from "../components/Hero";
+import Joblisting from "../components/Joblisting";
+import Navbar from "../components/Navbar";
+
+const Home = () => {
+  return (
+    <div>
+      <Navbar />
+      <Hero />
+      <Joblisting />
+      <AppDownload />
+      <Footer />
+    </div>
+  );
+};
+
+export default Home;
