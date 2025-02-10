@@ -1,4 +1,4 @@
-import { assets } from "../assets/assets";
+// import { assets } from "../assets/assets";
 import { useNavigate } from "react-router-dom";
 
 const JobCard = ({ job }) => {
@@ -7,7 +7,7 @@ const JobCard = ({ job }) => {
   return (
     <div className="border p-6 shadow rounded">
       <div className="flex justify-between items-center">
-        <img src={assets.company_icon} className="h-8" alt="" />
+        <img src={job.companyId.image} className="h-8" alt="" />
       </div>
       <h4 className="text-xl font-medium mt-2">{job.title}</h4>
       <div className="flex items-center gap-3 mt-2 text-xs">
